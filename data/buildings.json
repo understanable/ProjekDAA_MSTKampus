@@ -1,0 +1,143 @@
+{
+  "dataset_name": "UNS Kentingan Campus Buildings",
+  "version": "0.1.0",
+  "coordinate_order": "latitude, longitude",
+  "excluded_locations": [
+    {
+      "name": "Danau UNS",
+      "reason": "Bukan gedung; dikeluarkan dari eksperimen utama"
+    }
+  ],
+  "target_building_count": 21,
+  "current_building_count": 21,
+  "pending_building_count": 4,
+  "status": "incomplete",
+  "buildings": [
+    {
+      "id": "B01",
+      "name": "Rektorat",
+      "lat": -7.560943988101627,
+      "lon": 110.85660601983227
+    },
+    {
+      "id": "B02",
+      "name": "Auditorium",
+      "lat": -7.560023559577493,
+      "lon": 110.856617329824
+    },
+    {
+      "id": "B03",
+      "name": "Perpustakaan",
+      "lat": -7.558960791895698,
+      "lon": 110.85637399503324
+    },
+    {
+      "id": "B04",
+      "name": "UPT TIK",
+      "lat": -7.558331608045865,
+      "lon": 110.8571826317523
+    },
+    {
+      "id": "B05",
+      "name": "FMIPA",
+      "lat": -7.559356630949123,
+      "lon": 110.85830637864659
+    },
+    {
+      "id": "B06",
+      "name": "FK",
+      "lat": -7.558084566952364,
+      "lon": 110.85964398030933
+    },
+    {
+      "id": "B07",
+      "name": "Fakultas Pertanian",
+      "lat": -7.560945562253034,
+      "lon": 110.85841101097064
+    },
+    {
+      "id": "B09",
+      "name": "IKA",
+      "lat": -7.5620533681098685,
+      "lon": 110.85702396686912
+    },
+    {
+      "id": "B10",
+      "name": "Sekretariat SPMB",
+      "lat": -7.562270892488115,
+      "lon": 110.85688295337094
+    },
+    {
+      "id": "B11",
+      "name": "BAA BAPSI",
+      "lat": -7.562257074722953,
+      "lon": 110.85724689569842
+    },
+    {
+      "id": "B12",
+      "name": "LPPMP UNS",
+      "lat": -7.562153478494264,
+      "lon": 110.85603313717527
+    },
+    {
+      "id": "B13",
+      "name": "UNS INN",
+      "lat": -7.563292416901563,
+      "lon": 110.85588956687357
+    },
+    {
+      "id": "B14",
+      "name": "Fakultas Teknik",
+      "lat": -7.561692449239073,
+      "lon": 110.85402887975481
+    },
+    {
+      "id": "B15",
+      "name": "UTP2B UNS",
+      "lat": -7.559850790848451,
+      "lon": 110.85465013927983
+    },
+    {
+      "id": "B16",
+      "name": "Fakultas Ilmu Budaya",
+      "lat": -7.559607506121729,
+      "lon": 110.85561547605212
+    },
+    {
+      "id": "B17",
+      "name": "FSRD",
+      "lat": -7.559512875445162,
+      "lon": 110.854335918378
+    },
+    {
+      "id": "B18",
+      "name": "FEB",
+      "lat": -7.5580068711511705,
+      "lon": 110.85401727408643
+    },
+    {
+      "id": "B19",
+      "name": "FISIP",
+      "lat": -7.5570104118101895,
+      "lon": 110.85311586626379
+    },
+    {
+      "id": "B20",
+      "name": "Fakultas Hukum",
+      "lat": -7.556869618349179,
+      "lon": 110.8546011996729
+    },
+    {
+      "id": "B21",
+      "name": "FKIP",
+      "lat": -7.554876132241312,
+      "lon": 110.85611174906913
+    },
+    {
+      "id": "B22",
+      "name": "Pascasarjana",
+      "lat": -7.557049932577752,
+      "lon": 110.85670300692819
+    }
+  ]
+}

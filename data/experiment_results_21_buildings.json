@@ -1,0 +1,1250 @@
+{
+  "dataset": {
+    "active_buildings": 21,
+    "target_buildings": 25,
+    "missing_buildings": 4,
+    "excluded": [
+      "Danau UNS"
+    ]
+  },
+  "pedestrian_network": {
+    "nodes": 5357,
+    "edges": 5607,
+    "total_length_m": 64858.82
+  },
+  "snap_summary_m": {
+    "min": 0.56,
+    "min_building": "B03 (Perpustakaan)",
+    "median": 20.4,
+    "mean": 19.82,
+    "max": 40.26,
+    "max_building": "B15 (UTP2B UNS)",
+    "all_buildings": [
+      {
+        "id": "B01",
+        "name": "Rektorat",
+        "snap_m": 6.08
+      },
+      {
+        "id": "B02",
+        "name": "Auditorium",
+        "snap_m": 20.4
+      },
+      {
+        "id": "B03",
+        "name": "Perpustakaan",
+        "snap_m": 0.56
+      },
+      {
+        "id": "B04",
+        "name": "UPT TIK",
+        "snap_m": 7.81
+      },
+      {
+        "id": "B05",
+        "name": "FMIPA",
+        "snap_m": 20.76
+      },
+      {
+        "id": "B06",
+        "name": "FK",
+        "snap_m": 36.35
+      },
+      {
+        "id": "B07",
+        "name": "Fakultas Pertanian",
+        "snap_m": 2.34
+      },
+      {
+        "id": "B09",
+        "name": "IKA",
+        "snap_m": 20.02
+      },
+      {
+        "id": "B10",
+        "name": "Sekretariat SPMB",
+        "snap_m": 31.08
+      },
+      {
+        "id": "B11",
+        "name": "BAA BAPSI",
+        "snap_m": 23.6
+      },
+      {
+        "id": "B12",
+        "name": "LPPMP UNS",
+        "snap_m": 23.55
+      },
+      {
+        "id": "B13",
+        "name": "UNS INN",
+        "snap_m": 20.25
+      },
+      {
+        "id": "B14",
+        "name": "Fakultas Teknik",
+        "snap_m": 31.25
+      },
+      {
+        "id": "B15",
+        "name": "UTP2B UNS",
+        "snap_m": 40.26
+      },
+      {
+        "id": "B16",
+        "name": "Fakultas Ilmu Budaya",
+        "snap_m": 5.98
+      },
+      {
+        "id": "B17",
+        "name": "FSRD",
+        "snap_m": 27.58
+      },
+      {
+        "id": "B18",
+        "name": "FEB",
+        "snap_m": 18.68
+      },
+      {
+        "id": "B19",
+        "name": "FISIP",
+        "snap_m": 16.02
+      },
+      {
+        "id": "B20",
+        "name": "Fakultas Hukum",
+        "snap_m": 35.32
+      },
+      {
+        "id": "B21",
+        "name": "FKIP",
+        "snap_m": 6.5
+      },
+      {
+        "id": "B22",
+        "name": "Pascasarjana",
+        "snap_m": 21.86
+      }
+    ]
+  },
+  "edge_weight_distribution_m": {
+    "geographic": {
+      "min": 28.75,
+      "median": 362.07,
+      "mean": 389.25,
+      "max": 936.17
+    },
+    "realistic": {
+      "min": 35.43,
+      "median": 576.06,
+      "mean": 588.6,
+      "max": 1261.15
+    },
+    "pairwise_detour_ratio": {
+      "min": 0.9377,
+      "median": 1.4651,
+      "mean": 1.6607,
+      "max": 9.0338,
+      "top_5_detours": [
+        {
+          "edge_id": "B09--B10",
+          "geo_m": 28.75,
+          "real_m": 259.73,
+          "ratio": 9.034
+        },
+        {
+          "edge_id": "B10--B11",
+          "geo_m": 40.15,
+          "real_m": 224.31,
+          "ratio": 5.587
+        },
+        {
+          "edge_id": "B15--B16",
+          "geo_m": 109.79,
+          "real_m": 393.98,
+          "ratio": 3.588
+        },
+        {
+          "edge_id": "B18--B20",
+          "geo_m": 141.9,
+          "real_m": 497.09,
+          "ratio": 3.503
+        },
+        {
+          "edge_id": "B01--B09",
+          "geo_m": 131.68,
+          "real_m": 447.26,
+          "ratio": 3.397
+        }
+      ]
+    }
+  },
+  "validation": {
+    "geographic": {
+      "nodes": 21,
+      "edges": 210,
+      "connected": true,
+      "expected_complete_edges": 210,
+      "is_complete": true,
+      "expected_mst_edges": 20,
+      "expected_nodes_match": true,
+      "components": 1,
+      "isolated_nodes": [],
+      "snap_failures": []
+    },
+    "realistic": {
+      "nodes": 21,
+      "edges": 210,
+      "connected": true,
+      "expected_complete_edges": 210,
+      "is_complete": true,
+      "expected_mst_edges": 20,
+      "expected_nodes_match": true,
+      "components": 1,
+      "isolated_nodes": [],
+      "snap_failures": []
+    }
+  },
+  "benchmarks_1000_runs": {
+    "geographic_prim": {
+      "label": "Geographic + Prim",
+      "model": "geographic",
+      "algorithm": "prim",
+      "node_count": 21,
+      "edge_count": 210,
+      "selected_edge_count": 20,
+      "rejected_edge_count": 34,
+      "total_weight_m": 2652.4491,
+      "runtime_median_ms": 0.06202,
+      "runtime_mean_ms": 0.06221,
+      "runtime_stdev_ms": 0.00384,
+      "runtime_q25_ms": 0.06013,
+      "runtime_q75_ms": 0.0637,
+      "runtime_min_ms": 0.05427,
+      "runtime_max_ms": 0.08681,
+      "operations": {
+        "heap_pushes": 210,
+        "heap_pops": 54,
+        "visited_checks": 434,
+        "total_operations": 698
+      },
+      "mst_edges": [
+        {
+          "order": 1,
+          "id": "B01--B02",
+          "source": "B01",
+          "target": "B02",
+          "source_name": "Rektorat",
+          "target_name": "Auditorium",
+          "from_node": "B01",
+          "to_node": "B02",
+          "weight_m": 102.35
+        },
+        {
+          "order": 2,
+          "id": "B02--B16",
+          "source": "B02",
+          "target": "B16",
+          "source_name": "Auditorium",
+          "target_name": "Fakultas Ilmu Budaya",
+          "from_node": "B02",
+          "to_node": "B16",
+          "weight_m": 119.73
+        },
+        {
+          "order": 3,
+          "id": "B15--B16",
+          "source": "B15",
+          "target": "B16",
+          "source_name": "UTP2B UNS",
+          "target_name": "Fakultas Ilmu Budaya",
+          "from_node": "B16",
+          "to_node": "B15",
+          "weight_m": 109.79
+        },
+        {
+          "order": 4,
+          "id": "B15--B17",
+          "source": "B15",
+          "target": "B17",
+          "source_name": "UTP2B UNS",
+          "target_name": "FSRD",
+          "from_node": "B15",
+          "to_node": "B17",
+          "weight_m": 51.1
+        },
+        {
+          "order": 5,
+          "id": "B03--B16",
+          "source": "B03",
+          "target": "B16",
+          "source_name": "Perpustakaan",
+          "target_name": "Fakultas Ilmu Budaya",
+          "from_node": "B16",
+          "to_node": "B03",
+          "weight_m": 110.28
+        },
+        {
+          "order": 6,
+          "id": "B03--B04",
+          "source": "B03",
+          "target": "B04",
+          "source_name": "Perpustakaan",
+          "target_name": "UPT TIK",
+          "from_node": "B03",
+          "to_node": "B04",
+          "weight_m": 113.31
+        },
+        {
+          "order": 7,
+          "id": "B01--B09",
+          "source": "B01",
+          "target": "B09",
+          "source_name": "Rektorat",
+          "target_name": "IKA",
+          "from_node": "B01",
+          "to_node": "B09",
+          "weight_m": 131.68
+        },
+        {
+          "order": 8,
+          "id": "B09--B10",
+          "source": "B09",
+          "target": "B10",
+          "source_name": "IKA",
+          "target_name": "Sekretariat SPMB",
+          "from_node": "B09",
+          "to_node": "B10",
+          "weight_m": 28.75
+        },
+        {
+          "order": 9,
+          "id": "B09--B11",
+          "source": "B09",
+          "target": "B11",
+          "source_name": "IKA",
+          "target_name": "BAA BAPSI",
+          "from_node": "B09",
+          "to_node": "B11",
+          "weight_m": 33.42
+        },
+        {
+          "order": 10,
+          "id": "B10--B12",
+          "source": "B10",
+          "target": "B12",
+          "source_name": "Sekretariat SPMB",
+          "target_name": "LPPMP UNS",
+          "from_node": "B10",
+          "to_node": "B12",
+          "weight_m": 94.58
+        },
+        {
+          "order": 11,
+          "id": "B12--B13",
+          "source": "B12",
+          "target": "B13",
+          "source_name": "LPPMP UNS",
+          "target_name": "UNS INN",
+          "from_node": "B12",
+          "to_node": "B13",
+          "weight_m": 127.63
+        },
+        {
+          "order": 12,
+          "id": "B04--B22",
+          "source": "B04",
+          "target": "B22",
+          "source_name": "UPT TIK",
+          "target_name": "Pascasarjana",
+          "from_node": "B04",
+          "to_node": "B22",
+          "weight_m": 152.01
+        },
+        {
+          "order": 13,
+          "id": "B04--B05",
+          "source": "B04",
+          "target": "B05",
+          "source_name": "UPT TIK",
+          "target_name": "FMIPA",
+          "from_node": "B04",
+          "to_node": "B05",
+          "weight_m": 168.33
+        },
+        {
+          "order": 14,
+          "id": "B17--B18",
+          "source": "B17",
+          "target": "B18",
+          "source_name": "FSRD",
+          "target_name": "FEB",
+          "from_node": "B17",
+          "to_node": "B18",
+          "weight_m": 171.1
+        },
+        {
+          "order": 15,
+          "id": "B18--B20",
+          "source": "B18",
+          "target": "B20",
+          "source_name": "FEB",
+          "target_name": "Fakultas Hukum",
+          "from_node": "B18",
+          "to_node": "B20",
+          "weight_m": 141.9
+        },
+        {
+          "order": 16,
+          "id": "B18--B19",
+          "source": "B18",
+          "target": "B19",
+          "source_name": "FEB",
+          "target_name": "FISIP",
+          "from_node": "B18",
+          "to_node": "B19",
+          "weight_m": 148.83
+        },
+        {
+          "order": 17,
+          "id": "B05--B07",
+          "source": "B05",
+          "target": "B07",
+          "source_name": "FMIPA",
+          "target_name": "Fakultas Pertanian",
+          "from_node": "B05",
+          "to_node": "B07",
+          "weight_m": 177.06
+        },
+        {
+          "order": 18,
+          "id": "B05--B06",
+          "source": "B05",
+          "target": "B06",
+          "source_name": "FMIPA",
+          "target_name": "FK",
+          "from_node": "B05",
+          "to_node": "B06",
+          "weight_m": 204.32
+        },
+        {
+          "order": 19,
+          "id": "B14--B15",
+          "source": "B14",
+          "target": "B15",
+          "source_name": "Fakultas Teknik",
+          "target_name": "UTP2B UNS",
+          "from_node": "B15",
+          "to_node": "B14",
+          "weight_m": 215.93
+        },
+        {
+          "order": 20,
+          "id": "B21--B22",
+          "source": "B21",
+          "target": "B22",
+          "source_name": "FKIP",
+          "target_name": "Pascasarjana",
+          "from_node": "B22",
+          "to_node": "B21",
+          "weight_m": 250.35
+        }
+      ]
+    },
+    "geographic_kruskal": {
+      "label": "Geographic + Kruskal",
+      "model": "geographic",
+      "algorithm": "kruskal",
+      "node_count": 21,
+      "edge_count": 210,
+      "selected_edge_count": 20,
+      "rejected_edge_count": 34,
+      "total_weight_m": 2652.4491,
+      "runtime_median_ms": 0.04204,
+      "runtime_mean_ms": 0.04134,
+      "runtime_stdev_ms": 0.00438,
+      "runtime_q25_ms": 0.03688,
+      "runtime_q75_ms": 0.04463,
+      "runtime_min_ms": 0.03471,
+      "runtime_max_ms": 0.09624,
+      "operations": {
+        "edges_sorted": 210,
+        "sort_comparisons_est": 1620,
+        "edge_evaluations": 54,
+        "dsu_finds": 108,
+        "dsu_unions": 54,
+        "path_compressions": 9,
+        "total_operations": 1836
+      },
+      "mst_edges": [
+        {
+          "order": 1,
+          "id": "B09--B10",
+          "source": "B09",
+          "target": "B10",
+          "source_name": "IKA",
+          "target_name": "Sekretariat SPMB",
+          "from_node": "B09",
+          "to_node": "B10",
+          "weight_m": 28.75
+        },
+        {
+          "order": 2,
+          "id": "B09--B11",
+          "source": "B09",
+          "target": "B11",
+          "source_name": "IKA",
+          "target_name": "BAA BAPSI",
+          "from_node": "B09",
+          "to_node": "B11",
+          "weight_m": 33.42
+        },
+        {
+          "order": 3,
+          "id": "B15--B17",
+          "source": "B15",
+          "target": "B17",
+          "source_name": "UTP2B UNS",
+          "target_name": "FSRD",
+          "from_node": "B15",
+          "to_node": "B17",
+          "weight_m": 51.1
+        },
+        {
+          "order": 4,
+          "id": "B10--B12",
+          "source": "B10",
+          "target": "B12",
+          "source_name": "Sekretariat SPMB",
+          "target_name": "LPPMP UNS",
+          "from_node": "B10",
+          "to_node": "B12",
+          "weight_m": 94.58
+        },
+        {
+          "order": 5,
+          "id": "B01--B02",
+          "source": "B01",
+          "target": "B02",
+          "source_name": "Rektorat",
+          "target_name": "Auditorium",
+          "from_node": "B01",
+          "to_node": "B02",
+          "weight_m": 102.35
+        },
+        {
+          "order": 6,
+          "id": "B15--B16",
+          "source": "B15",
+          "target": "B16",
+          "source_name": "UTP2B UNS",
+          "target_name": "Fakultas Ilmu Budaya",
+          "from_node": "B15",
+          "to_node": "B16",
+          "weight_m": 109.79
+        },
+        {
+          "order": 7,
+          "id": "B03--B16",
+          "source": "B03",
+          "target": "B16",
+          "source_name": "Perpustakaan",
+          "target_name": "Fakultas Ilmu Budaya",
+          "from_node": "B03",
+          "to_node": "B16",
+          "weight_m": 110.28
+        },
+        {
+          "order": 8,
+          "id": "B03--B04",
+          "source": "B03",
+          "target": "B04",
+          "source_name": "Perpustakaan",
+          "target_name": "UPT TIK",
+          "from_node": "B03",
+          "to_node": "B04",
+          "weight_m": 113.31
+        },
+        {
+          "order": 9,
+          "id": "B02--B16",
+          "source": "B02",
+          "target": "B16",
+          "source_name": "Auditorium",
+          "target_name": "Fakultas Ilmu Budaya",
+          "from_node": "B02",
+          "to_node": "B16",
+          "weight_m": 119.73
+        },
+        {
+          "order": 10,
+          "id": "B12--B13",
+          "source": "B12",
+          "target": "B13",
+          "source_name": "LPPMP UNS",
+          "target_name": "UNS INN",
+          "from_node": "B12",
+          "to_node": "B13",
+          "weight_m": 127.63
+        },
+        {
+          "order": 11,
+          "id": "B01--B09",
+          "source": "B01",
+          "target": "B09",
+          "source_name": "Rektorat",
+          "target_name": "IKA",
+          "from_node": "B01",
+          "to_node": "B09",
+          "weight_m": 131.68
+        },
+        {
+          "order": 12,
+          "id": "B18--B20",
+          "source": "B18",
+          "target": "B20",
+          "source_name": "FEB",
+          "target_name": "Fakultas Hukum",
+          "from_node": "B18",
+          "to_node": "B20",
+          "weight_m": 141.9
+        },
+        {
+          "order": 13,
+          "id": "B18--B19",
+          "source": "B18",
+          "target": "B19",
+          "source_name": "FEB",
+          "target_name": "FISIP",
+          "from_node": "B18",
+          "to_node": "B19",
+          "weight_m": 148.83
+        },
+        {
+          "order": 14,
+          "id": "B04--B22",
+          "source": "B04",
+          "target": "B22",
+          "source_name": "UPT TIK",
+          "target_name": "Pascasarjana",
+          "from_node": "B04",
+          "to_node": "B22",
+          "weight_m": 152.01
+        },
+        {
+          "order": 15,
+          "id": "B04--B05",
+          "source": "B04",
+          "target": "B05",
+          "source_name": "UPT TIK",
+          "target_name": "FMIPA",
+          "from_node": "B04",
+          "to_node": "B05",
+          "weight_m": 168.33
+        },
+        {
+          "order": 16,
+          "id": "B17--B18",
+          "source": "B17",
+          "target": "B18",
+          "source_name": "FSRD",
+          "target_name": "FEB",
+          "from_node": "B17",
+          "to_node": "B18",
+          "weight_m": 171.1
+        },
+        {
+          "order": 17,
+          "id": "B05--B07",
+          "source": "B05",
+          "target": "B07",
+          "source_name": "FMIPA",
+          "target_name": "Fakultas Pertanian",
+          "from_node": "B05",
+          "to_node": "B07",
+          "weight_m": 177.06
+        },
+        {
+          "order": 18,
+          "id": "B05--B06",
+          "source": "B05",
+          "target": "B06",
+          "source_name": "FMIPA",
+          "target_name": "FK",
+          "from_node": "B05",
+          "to_node": "B06",
+          "weight_m": 204.32
+        },
+        {
+          "order": 19,
+          "id": "B14--B15",
+          "source": "B14",
+          "target": "B15",
+          "source_name": "Fakultas Teknik",
+          "target_name": "UTP2B UNS",
+          "from_node": "B14",
+          "to_node": "B15",
+          "weight_m": 215.93
+        },
+        {
+          "order": 20,
+          "id": "B21--B22",
+          "source": "B21",
+          "target": "B22",
+          "source_name": "FKIP",
+          "target_name": "Pascasarjana",
+          "from_node": "B21",
+          "to_node": "B22",
+          "weight_m": 250.35
+        }
+      ]
+    },
+    "realistic_prim": {
+      "label": "Realistic + Prim",
+      "model": "realistic",
+      "algorithm": "prim",
+      "node_count": 21,
+      "edge_count": 210,
+      "selected_edge_count": 20,
+      "rejected_edge_count": 18,
+      "total_weight_m": 4553.6234,
+      "runtime_median_ms": 0.05975,
+      "runtime_mean_ms": 0.05955,
+      "runtime_stdev_ms": 0.00414,
+      "runtime_q25_ms": 0.05671,
+      "runtime_q75_ms": 0.06097,
+      "runtime_min_ms": 0.05189,
+      "runtime_max_ms": 0.1012,
+      "operations": {
+        "heap_pushes": 210,
+        "heap_pops": 38,
+        "visited_checks": 418,
+        "total_operations": 666
+      },
+      "mst_edges": [
+        {
+          "order": 1,
+          "id": "B01--B10",
+          "source": "B01",
+          "target": "B10",
+          "source_name": "Rektorat",
+          "target_name": "Sekretariat SPMB",
+          "from_node": "B01",
+          "to_node": "B10",
+          "weight_m": 187.53
+        },
+        {
+          "order": 2,
+          "id": "B10--B12",
+          "source": "B10",
+          "target": "B12",
+          "source_name": "Sekretariat SPMB",
+          "target_name": "LPPMP UNS",
+          "from_node": "B10",
+          "to_node": "B12",
+          "weight_m": 137.65
+        },
+        {
+          "order": 3,
+          "id": "B12--B13",
+          "source": "B12",
+          "target": "B13",
+          "source_name": "LPPMP UNS",
+          "target_name": "UNS INN",
+          "from_node": "B12",
+          "to_node": "B13",
+          "weight_m": 121.67
+        },
+        {
+          "order": 4,
+          "id": "B10--B11",
+          "source": "B10",
+          "target": "B11",
+          "source_name": "Sekretariat SPMB",
+          "target_name": "BAA BAPSI",
+          "from_node": "B10",
+          "to_node": "B11",
+          "weight_m": 224.31
+        },
+        {
+          "order": 5,
+          "id": "B09--B11",
+          "source": "B09",
+          "target": "B11",
+          "source_name": "IKA",
+          "target_name": "BAA BAPSI",
+          "from_node": "B11",
+          "to_node": "B09",
+          "weight_m": 35.43
+        },
+        {
+          "order": 6,
+          "id": "B01--B02",
+          "source": "B01",
+          "target": "B02",
+          "source_name": "Rektorat",
+          "target_name": "Auditorium",
+          "from_node": "B01",
+          "to_node": "B02",
+          "weight_m": 253.91
+        },
+        {
+          "order": 7,
+          "id": "B02--B03",
+          "source": "B02",
+          "target": "B03",
+          "source_name": "Auditorium",
+          "target_name": "Perpustakaan",
+          "from_node": "B02",
+          "to_node": "B03",
+          "weight_m": 113.63
+        },
+        {
+          "order": 8,
+          "id": "B03--B04",
+          "source": "B03",
+          "target": "B04",
+          "source_name": "Perpustakaan",
+          "target_name": "UPT TIK",
+          "from_node": "B03",
+          "to_node": "B04",
+          "weight_m": 204.7
+        },
+        {
+          "order": 9,
+          "id": "B02--B16",
+          "source": "B02",
+          "target": "B16",
+          "source_name": "Auditorium",
+          "target_name": "Fakultas Ilmu Budaya",
+          "from_node": "B02",
+          "to_node": "B16",
+          "weight_m": 243.62
+        },
+        {
+          "order": 10,
+          "id": "B01--B07",
+          "source": "B01",
+          "target": "B07",
+          "source_name": "Rektorat",
+          "target_name": "Fakultas Pertanian",
+          "from_node": "B01",
+          "to_node": "B07",
+          "weight_m": 276.17
+        },
+        {
+          "order": 11,
+          "id": "B04--B05",
+          "source": "B04",
+          "target": "B05",
+          "source_name": "UPT TIK",
+          "target_name": "FMIPA",
+          "from_node": "B04",
+          "to_node": "B05",
+          "weight_m": 284.13
+        },
+        {
+          "order": 12,
+          "id": "B01--B15",
+          "source": "B01",
+          "target": "B15",
+          "source_name": "Rektorat",
+          "target_name": "UTP2B UNS",
+          "from_node": "B01",
+          "to_node": "B15",
+          "weight_m": 288.24
+        },
+        {
+          "order": 13,
+          "id": "B15--B17",
+          "source": "B15",
+          "target": "B17",
+          "source_name": "UTP2B UNS",
+          "target_name": "FSRD",
+          "from_node": "B15",
+          "to_node": "B17",
+          "weight_m": 111.72
+        },
+        {
+          "order": 14,
+          "id": "B17--B18",
+          "source": "B17",
+          "target": "B18",
+          "source_name": "FSRD",
+          "target_name": "FEB",
+          "from_node": "B17",
+          "to_node": "B18",
+          "weight_m": 268.19
+        },
+        {
+          "order": 15,
+          "id": "B18--B19",
+          "source": "B18",
+          "target": "B19",
+          "source_name": "FEB",
+          "target_name": "FISIP",
+          "from_node": "B18",
+          "to_node": "B19",
+          "weight_m": 315.11
+        },
+        {
+          "order": 16,
+          "id": "B19--B20",
+          "source": "B19",
+          "target": "B20",
+          "source_name": "FISIP",
+          "target_name": "Fakultas Hukum",
+          "from_node": "B19",
+          "to_node": "B20",
+          "weight_m": 181.97
+        },
+        {
+          "order": 17,
+          "id": "B20--B21",
+          "source": "B20",
+          "target": "B21",
+          "source_name": "Fakultas Hukum",
+          "target_name": "FKIP",
+          "from_node": "B20",
+          "to_node": "B21",
+          "weight_m": 266.81
+        },
+        {
+          "order": 18,
+          "id": "B04--B22",
+          "source": "B04",
+          "target": "B22",
+          "source_name": "UPT TIK",
+          "target_name": "Pascasarjana",
+          "from_node": "B04",
+          "to_node": "B22",
+          "weight_m": 317.47
+        },
+        {
+          "order": 19,
+          "id": "B06--B22",
+          "source": "B06",
+          "target": "B22",
+          "source_name": "FK",
+          "target_name": "Pascasarjana",
+          "from_node": "B22",
+          "to_node": "B06",
+          "weight_m": 353.65
+        },
+        {
+          "order": 20,
+          "id": "B14--B17",
+          "source": "B14",
+          "target": "B17",
+          "source_name": "Fakultas Teknik",
+          "target_name": "FSRD",
+          "from_node": "B17",
+          "to_node": "B14",
+          "weight_m": 367.68
+        }
+      ]
+    },
+    "realistic_kruskal": {
+      "label": "Realistic + Kruskal",
+      "model": "realistic",
+      "algorithm": "kruskal",
+      "node_count": 21,
+      "edge_count": 210,
+      "selected_edge_count": 20,
+      "rejected_edge_count": 18,
+      "total_weight_m": 4553.6234,
+      "runtime_median_ms": 0.03366,
+      "runtime_mean_ms": 0.03552,
+      "runtime_stdev_ms": 0.00462,
+      "runtime_q25_ms": 0.03143,
+      "runtime_q75_ms": 0.03995,
+      "runtime_min_ms": 0.02954,
+      "runtime_max_ms": 0.06251,
+      "operations": {
+        "edges_sorted": 210,
+        "sort_comparisons_est": 1620,
+        "edge_evaluations": 38,
+        "dsu_finds": 76,
+        "dsu_unions": 38,
+        "path_compressions": 6,
+        "total_operations": 1772
+      },
+      "mst_edges": [
+        {
+          "order": 1,
+          "id": "B09--B11",
+          "source": "B09",
+          "target": "B11",
+          "source_name": "IKA",
+          "target_name": "BAA BAPSI",
+          "from_node": "B09",
+          "to_node": "B11",
+          "weight_m": 35.43
+        },
+        {
+          "order": 2,
+          "id": "B15--B17",
+          "source": "B15",
+          "target": "B17",
+          "source_name": "UTP2B UNS",
+          "target_name": "FSRD",
+          "from_node": "B15",
+          "to_node": "B17",
+          "weight_m": 111.72
+        },
+        {
+          "order": 3,
+          "id": "B02--B03",
+          "source": "B02",
+          "target": "B03",
+          "source_name": "Auditorium",
+          "target_name": "Perpustakaan",
+          "from_node": "B02",
+          "to_node": "B03",
+          "weight_m": 113.63
+        },
+        {
+          "order": 4,
+          "id": "B12--B13",
+          "source": "B12",
+          "target": "B13",
+          "source_name": "LPPMP UNS",
+          "target_name": "UNS INN",
+          "from_node": "B12",
+          "to_node": "B13",
+          "weight_m": 121.67
+        },
+        {
+          "order": 5,
+          "id": "B10--B12",
+          "source": "B10",
+          "target": "B12",
+          "source_name": "Sekretariat SPMB",
+          "target_name": "LPPMP UNS",
+          "from_node": "B10",
+          "to_node": "B12",
+          "weight_m": 137.65
+        },
+        {
+          "order": 6,
+          "id": "B19--B20",
+          "source": "B19",
+          "target": "B20",
+          "source_name": "FISIP",
+          "target_name": "Fakultas Hukum",
+          "from_node": "B19",
+          "to_node": "B20",
+          "weight_m": 181.97
+        },
+        {
+          "order": 7,
+          "id": "B01--B10",
+          "source": "B01",
+          "target": "B10",
+          "source_name": "Rektorat",
+          "target_name": "Sekretariat SPMB",
+          "from_node": "B01",
+          "to_node": "B10",
+          "weight_m": 187.53
+        },
+        {
+          "order": 8,
+          "id": "B03--B04",
+          "source": "B03",
+          "target": "B04",
+          "source_name": "Perpustakaan",
+          "target_name": "UPT TIK",
+          "from_node": "B03",
+          "to_node": "B04",
+          "weight_m": 204.7
+        },
+        {
+          "order": 9,
+          "id": "B10--B11",
+          "source": "B10",
+          "target": "B11",
+          "source_name": "Sekretariat SPMB",
+          "target_name": "BAA BAPSI",
+          "from_node": "B10",
+          "to_node": "B11",
+          "weight_m": 224.31
+        },
+        {
+          "order": 10,
+          "id": "B02--B16",
+          "source": "B02",
+          "target": "B16",
+          "source_name": "Auditorium",
+          "target_name": "Fakultas Ilmu Budaya",
+          "from_node": "B02",
+          "to_node": "B16",
+          "weight_m": 243.62
+        },
+        {
+          "order": 11,
+          "id": "B01--B02",
+          "source": "B01",
+          "target": "B02",
+          "source_name": "Rektorat",
+          "target_name": "Auditorium",
+          "from_node": "B01",
+          "to_node": "B02",
+          "weight_m": 253.91
+        },
+        {
+          "order": 12,
+          "id": "B20--B21",
+          "source": "B20",
+          "target": "B21",
+          "source_name": "Fakultas Hukum",
+          "target_name": "FKIP",
+          "from_node": "B20",
+          "to_node": "B21",
+          "weight_m": 266.81
+        },
+        {
+          "order": 13,
+          "id": "B17--B18",
+          "source": "B17",
+          "target": "B18",
+          "source_name": "FSRD",
+          "target_name": "FEB",
+          "from_node": "B17",
+          "to_node": "B18",
+          "weight_m": 268.19
+        },
+        {
+          "order": 14,
+          "id": "B01--B07",
+          "source": "B01",
+          "target": "B07",
+          "source_name": "Rektorat",
+          "target_name": "Fakultas Pertanian",
+          "from_node": "B01",
+          "to_node": "B07",
+          "weight_m": 276.17
+        },
+        {
+          "order": 15,
+          "id": "B04--B05",
+          "source": "B04",
+          "target": "B05",
+          "source_name": "UPT TIK",
+          "target_name": "FMIPA",
+          "from_node": "B04",
+          "to_node": "B05",
+          "weight_m": 284.13
+        },
+        {
+          "order": 16,
+          "id": "B01--B15",
+          "source": "B01",
+          "target": "B15",
+          "source_name": "Rektorat",
+          "target_name": "UTP2B UNS",
+          "from_node": "B01",
+          "to_node": "B15",
+          "weight_m": 288.24
+        },
+        {
+          "order": 17,
+          "id": "B18--B19",
+          "source": "B18",
+          "target": "B19",
+          "source_name": "FEB",
+          "target_name": "FISIP",
+          "from_node": "B18",
+          "to_node": "B19",
+          "weight_m": 315.11
+        },
+        {
+          "order": 18,
+          "id": "B04--B22",
+          "source": "B04",
+          "target": "B22",
+          "source_name": "UPT TIK",
+          "target_name": "Pascasarjana",
+          "from_node": "B04",
+          "to_node": "B22",
+          "weight_m": 317.47
+        },
+        {
+          "order": 19,
+          "id": "B06--B22",
+          "source": "B06",
+          "target": "B22",
+          "source_name": "FK",
+          "target_name": "Pascasarjana",
+          "from_node": "B06",
+          "to_node": "B22",
+          "weight_m": 353.65
+        },
+        {
+          "order": 20,
+          "id": "B14--B17",
+          "source": "B14",
+          "target": "B17",
+          "source_name": "Fakultas Teknik",
+          "target_name": "FSRD",
+          "from_node": "B14",
+          "to_node": "B17",
+          "weight_m": 367.68
+        }
+      ]
+    }
+  },
+  "prim_root_invariance": {
+    "geographic_weight_spread_m": 4.547473508864641e-13,
+    "realistic_weight_spread_m": 9.094947017729282e-13,
+    "geographic_rejected_min_max": [
+      20,
+      34
+    ],
+    "realistic_rejected_min_max": [
+      17,
+      18
+    ]
+  },
+  "topology_comparison": {
+    "shared_edge_count": 11,
+    "shared_edges": [
+      "B01--B02",
+      "B02--B16",
+      "B03--B04",
+      "B04--B05",
+      "B04--B22",
+      "B09--B11",
+      "B10--B12",
+      "B12--B13",
+      "B15--B17",
+      "B17--B18",
+      "B18--B19"
+    ],
+    "only_geographic_edges": [
+      "B01--B09",
+      "B03--B16",
+      "B05--B06",
+      "B05--B07",
+      "B09--B10",
+      "B14--B15",
+      "B15--B16",
+      "B18--B20",
+      "B21--B22"
+    ],
+    "only_realistic_edges": [
+      "B01--B07",
+      "B01--B10",
+      "B01--B15",
+      "B02--B03",
+      "B06--B22",
+      "B10--B11",
+      "B14--B17",
+      "B19--B20",
+      "B20--B21"
+    ],
+    "mst_detour_ratio": 1.7168,
+    "mst_weight_diff_m": 1901.17,
+    "unique_pedestrian_corridor_m": 3838.51,
+    "shared_corridor_saving_m": 715.12
+  }
+}
